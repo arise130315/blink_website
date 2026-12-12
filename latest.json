@@ -1,17 +1,17 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "downloadUrl": "https://blinkwork.cn/download.html",
-  "notes": "全局毛玻璃质感升级并支持开关\n修复 AI 执行中滚动与输入卡顿\n支持面板与 /压缩 手动压缩上下文\n修复项目移至云端报版本较旧\n另有大网页预览与记忆等多项改进",
+  "notes": "全站升级 WebGL2 液态玻璃质感\n部署链接支持开关顶部推广条\n大幅优化文件切回预览速度\n内置官方「设计同学」技能\n另有缓存清理与多项交互修复",
   "packages": {
     "darwin-arm64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.7.0-mac-arm64.zip",
-      "sha256": "d37bd780b3b6d1cb995eb801b054e88ab7765760cf6a440b0e851513932aaad3",
-      "size": 157449531
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.8.0-mac-arm64.zip",
+      "sha256": "8f88cfdb8ff60085053836a7ce0b6c5fb2dd193adee9379b11ac182a32c58db4",
+      "size": 157955510
     },
     "darwin-x64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.7.0-mac-x64.zip",
-      "sha256": "856c731a8dc7056e53e5e3723021df086efcd58cafdb515309d19ba30f9b9533",
-      "size": 169169650
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.8.0-mac-x64.zip",
+      "sha256": "fc8c83900857db1b49731f0fa232407df3153c10b5b44bc490d343bf1c38c55a",
+      "size": 169675560
     }
   }
 }
