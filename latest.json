@@ -1,17 +1,17 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "downloadUrl": "https://blinkwork.cn/download.html",
-  "notes": "全站升级 WebGL2 液态玻璃质感\n部署链接支持开关顶部推广条\n大幅优化文件切回预览速度\n内置官方「设计同学」技能\n另有缓存清理与多项交互修复",
+  "notes": "全系办公文档（.doc/.xls/.ppt/RTF/ODF）原生解析与防乱码守卫\n新增 14 品类 70 套可交互物料模版与实时编辑\n全模型只读工具并行提速与高分屏操控保真\n液态玻璃 3D 日期滚轮、遮罩修复与流畅度优化",
   "packages": {
     "darwin-arm64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.8.0-mac-arm64.zip",
-      "sha256": "8f88cfdb8ff60085053836a7ce0b6c5fb2dd193adee9379b11ac182a32c58db4",
-      "size": 157955510
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.0-mac-arm64.zip",
+      "sha256": "08ffc5054b08a56daa8d7f922e79363a7bced2a2b830ca16db3c0940ac09cc9b",
+      "size": 166516786
     },
     "darwin-x64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.8.0-mac-x64.zip",
-      "sha256": "fc8c83900857db1b49731f0fa232407df3153c10b5b44bc490d343bf1c38c55a",
-      "size": 169675560
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.0-mac-x64.zip",
+      "sha256": "d1b3dfb7efcf955681e8f8684fb2e17f5a44a13f72b03b23edb1484bbc039b32",
+      "size": 178236803
     }
   }
 }
