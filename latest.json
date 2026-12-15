@@ -1,17 +1,17 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "downloadUrl": "https://blinkwork.cn/download.html",
-  "notes": "全系办公文档（.doc/.xls/.ppt/RTF/ODF）原生解析与防乱码守卫\n新增 14 品类 70 套可交互物料模版与实时编辑\n全模型只读工具并行提速与高分屏操控保真\n液态玻璃 3D 日期滚轮、遮罩修复与流畅度优化",
+  "notes": "称呼与档案更稳，取消误判改名\n修复文档讨论与撤回误判报错\n优化多轮改稿与后台任务起名展示",
   "packages": {
     "darwin-arm64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.0-mac-arm64.zip",
-      "sha256": "08ffc5054b08a56daa8d7f922e79363a7bced2a2b830ca16db3c0940ac09cc9b",
-      "size": 166516786
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.1-mac-arm64.zip",
+      "sha256": "93b15d153d1cd2826651ca3e9544badc0fc6b35d81b5e91fbba122935c2f1c07",
+      "size": 166516850
     },
     "darwin-x64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.0-mac-x64.zip",
-      "sha256": "d1b3dfb7efcf955681e8f8684fb2e17f5a44a13f72b03b23edb1484bbc039b32",
-      "size": 178236803
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-1.9.1-mac-x64.zip",
+      "sha256": "31c79429b18afc0a1ee4e66e696558215a8e20b3d0c2504899d7008d4e2fc95d",
+      "size": 178236914
     }
   }
 }
