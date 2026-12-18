@@ -1,17 +1,17 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "downloadUrl": "https://blinkwork.cn/download.html",
-  "notes": "切换对话秒开不闪动，顶栏底栏更稳\n切回「主要聊天」不再白屏，打开更快\n修复更新气泡圆角外框等界面细节",
+  "notes": "联网查询可看进度\n过程自动收起，回复逐段显示\n14 类运营物料各有 10 套模板",
   "packages": {
     "darwin-arm64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.0-mac-arm64.zip",
-      "sha256": "82137185233d02429d006297f29823d5e8807769aeb9de6f0ac65f5af7c313c4",
-      "size": 166524281
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.1-mac-arm64.zip",
+      "sha256": "feda70791e9c593465160373cbccdd2c98cdb4e8cd4bc6b8a6f752ebc0b20aaf",
+      "size": 208905339
     },
     "darwin-x64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.0-mac-x64.zip",
-      "sha256": "fc00c7d9fbf8db19aeaf8dcbde860269d5f147c6e37903c1b7b125021646dc94",
-      "size": 178244387
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.1-mac-x64.zip",
+      "sha256": "41e2730822cd3ca5627fa65ce48fd0bfd77858bba8cd3c6b799a0c7bb47f6324",
+      "size": 220625457
     }
   }
 }
