@@ -1,17 +1,17 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "downloadUrl": "https://blinkwork.cn/download.html",
-  "notes": "联网查询可看进度\n过程自动收起，回复逐段显示\n14 类运营物料各有 10 套模板",
+  "notes": "规划与执行分离，减少误建提醒\n支持批量核对标题，一次确认删除\n删改先核对对象，防止跨应用误删",
   "packages": {
     "darwin-arm64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.1-mac-arm64.zip",
-      "sha256": "feda70791e9c593465160373cbccdd2c98cdb4e8cd4bc6b8a6f752ebc0b20aaf",
-      "size": 208905339
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.2-mac-arm64.zip",
+      "sha256": "f71fe9cc7c12022f7da96bd8f641e1cbe85882b39e2c9537de3db8dc6b67182c",
+      "size": 208929563
     },
     "darwin-x64": {
-      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.1-mac-x64.zip",
-      "sha256": "41e2730822cd3ca5627fa65ce48fd0bfd77858bba8cd3c6b799a0c7bb47f6324",
-      "size": 220625457
+      "url": "https://blink-dl-1310488725.cos.ap-guangzhou.myqcloud.com/download/blink-2.1.2-mac-x64.zip",
+      "sha256": "9d9904c5d0817b765a772f085e98a30c78b49cc26b608acc873f61c3cf8ede1c",
+      "size": 220649630
     }
   }
 }
